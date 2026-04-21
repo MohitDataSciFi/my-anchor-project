@@ -1,0 +1,36 @@
+# Anchor API — Python Dependencies
+
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic[email]==2.10.4
+pydantic-settings==2.7.1
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+alembic==1.14.1
+greenlet==3.1.1
+
+# Auth & Security
+PyJWT==2.10.1
+cryptography==44.0.0
+
+# HTTP client
+httpx==0.28.1
+
+# Redis
+redis==5.2.1
+
+# Celery
+celery[redis]==5.4.0
+
+# LLM SDKs (optional, we use httpx directly but keep for future)
+# groq==0.12.0
+# openai==1.58.0
+# google-generativeai==0.8.0
+
+# Utilities
+python-dotenv==1.0.1
+python-multipart==0.0.18
